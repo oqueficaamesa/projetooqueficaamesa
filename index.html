@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>O Que Fica à Mesa — Projeto Transmídia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body id="topo">
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#topo" class="brand">
+
+                <svg class="brand-logo-svg" viewBox="0 0 240 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+                    <!-- Vapor -->
+                    <path fill="currentColor" d="
+                    M120 8
+                    C165 16 169 49 133 64
+                    C100 78 102 94 128 106
+                    C80 103 70 72 104 53
+                    C139 34 140 20 120 8 Z" />
+
+                    <path fill="currentColor" d="
+                    M157 40
+                    C181 59 169 77 149 84
+                    C132 91 132 99 141 108
+                    C111 96 123 78 142 68
+                    C157 60 162 50 157 40 Z" />
+
+                    <!-- Tampa da panela -->
+                    <ellipse cx="120" cy="116" rx="15" ry="6" fill="currentColor" />
+
+                    <rect x="115" y="116" width="10" height="12" fill="currentColor" />
+
+                    <path fill="currentColor" d="
+                    M69 143
+                    Q120 100 171 143
+                    Q120 153 69 143 Z" />
+
+                    <!-- Alças -->
+                    <path d="M65 157
+                    C28 132 30 168 66 170" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" />
+
+                    <path d="M175 157
+                    C212 132 210 168 174 170" fill="none" stroke="currentColor" stroke-width="8"
+                        stroke-linecap="round" />
+
+                    <!-- Corpo da panela -->
+                    <defs>
+                        <mask id="familia-panela">
+                            <rect width="240" height="220" fill="white" />
+
+                            <!-- Cabeças -->
+                            <circle cx="92" cy="172" r="8" fill="black" />
+                            <circle cx="120" cy="162" r="9" fill="black" />
+                            <circle cx="148" cy="172" r="8" fill="black" />
+
+                            <!-- Silhuetas da família -->
+                            <path d="M73 207 Q92 171 111 207
+                                 M100 207 Q120 158 140 207
+                                 M129 207 Q148 171 167 207" fill="none" stroke="black" stroke-width="4" />
+                        </mask>
+                    </defs>
+
+                    <path fill="currentColor" mask="url(#familia-panela)" d="
+                    M60 150
+                    Q120 166 180 150
+                    L175 176
+                    Q169 207 120 207
+                    Q71 207 65 176 Z" />
+
+                    <!-- Prato -->
+                    <path fill="currentColor" d="
+                    M45 164
+                    C-15 190 26 229 125 218
+                    C177 214 205 197 213 186
+                    C175 208 108 218 53 202
+                    C16 191 24 178 45 164 Z" />
+
+                    <path fill="currentColor" d="
+                    M194 163
+                    C248 179 245 205 185 214
+                    C218 197 229 181 194 163 Z" />
+
+                    <!-- Detalhes laterais -->
+                    <path d="M44 140 L30 130
+                         M54 130 L44 115
+                         M196 140 L210 130
+                         M186 130 L196 115" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+
+                </svg>
+
+                <span class="brand-text">
+                    O Que Fica à Mesa
+                    <small>PROJETO TRANSMÍDIA</small>
+                </span>
+
+            </a>
+
+            <nav>
+                <a href="#receitas">Receitas</a>
+                <a href="#historias">Histórias de Família</a>
+                <a href="#envie">Envie a sua</a>
+            </nav>
+        </div>
+    </header>
+    <section class="hero" id="inicio">
+        <!-- Coloque video-capa.mp4 na mesma pasta do index.html -->
+        <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+            <source src="video-capa.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <div class="overline light">— &nbsp; NARRATIVAS E PRODUÇÕES TRANSMÍDIA</div>
+            <h1>O Que Fica <em>à Mesa</em></h1>
+            <p>Toda receita guarda uma mesa, uma voz e um domingo<br> inteiro. Este site é a extensão do nosso
+                curta-metragem<br> sobre o que se serve junto com a comida.</p><a class="scroll" href="#sobre">ROLE PARA
+                CONHECER AS HISTÓRIAS &nbsp; ↓</a>
+        </div>
+    </section>
+    <main>
+        <section id="sobre" class="intro">
+            <div class="intro-content">
+                <div class="overline">O QUE EXISTE POR TRÁS DE UMA RECEITA?</div>
+                <h2>Muito mais do que ingredientes.</h2>
+                <p>A culinária em família é uma forma de guardar e compartilhar memórias. Uma receita pode atravessar
+                    gerações, carregar o jeito de fazer de uma avó, lembrar um almoço de domingo ou trazer de volta o
+                    cheiro de uma casa que marcou a infância.</p>
+                <p>Por trás de cada ingrediente existe uma história. Por trás de cada preparo, uma pessoa. E, muitas
+                    vezes, ao redor da mesa, existe uma família inteira reunida para conversar, rir, celebrar e criar
+                    novas lembranças.</p>
+                <blockquote>“Algumas receitas não são escritas apenas com medidas. São escritas com memória.”
+                </blockquote>
+            </div>
+        </section>
+        <section id="receitas" class="recipes">
+            <div class="narrow">
+                <div class="overline">RECEITAS</div>
+                <h2>Nossas Receitas</h2>
+                <p class="subtitle">Cada receita tem um sabor, mas também tem um momento que merece ser lembrado.</p>
+                <div class="cards">
+                    <article class="card"><img src="IMG_2917.JPG" alt="Comida caseira">
+                        <div class="card-body">
+                            <div class="tag">RECEITA DE FAMÍLIA</div>
+                            <h3>Batata Gratinada</h3>
+                            <div class="author">Por Breno</div>
+                            <p>A receita da batata gratinada foi passada de geração em geração, a partir do caderno de
+                                receitas de Luiza, mãe da vó Cenira. Ela a prepará-la e, em uma ocasião comemorativa,
+                                decidiu servir o prato à família. A receita fez tanto sucesso que passou a estar
+                                presente nas festas e nos encontros familiares. Desde então, a batata gratinada se
+                                tornou uma tradição à mesa, carregando consigo memórias, afeto e o sabor especial dos
+                                momentos compartilhados em família.</p>
+                        </div>
+                    </article>
+                    <article class="card"><img
+                            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                            alt="Pessoas cozinhando">
+                        <div class="card-body">
+                            <div class="tag">MEMÓRIA DE INFÂNCIA</div>
+                            <h3>Feijão no Copo</h3>
+                            <div class="author">Por Isadora</div>
+                            <p>O feijão da dona Iolanda era famoso no bairro por ser comido até mesmo puro.
+                                Mãe de quatro filhos, Maria Iolanda sempre recepcionava a família e amigos em sua casa
+                                oferecendo as comidas preparadas com amor e cuidado de um jeitinho que só ela tinha!
+                                Um amigo dos seus filhos achava o feijão tão gostoso que ele o comia puro em um copo
+                                americano e ia até lá só pra isso.
+                                Ela sempre preparava a comida pensando em quem ia comer ao colocar os ingredientes na
+                                panela, então se existia algo que os seus filhos não gostavam ela nem fazia…</p>
+                        </div>
+                    </article>
+                    <article class="card"><img
+                            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                            alt="Salada colorida">
+                        <div class="card-body">
+                            <div class="tag">DOCE EM FAMÍLIA</div>
+                            <h3>Pudim de Claras</h3>
+                            <div class="author">Por Júnia</div>
+                            <p>O pudim de claras era uma receita especial de Neusa, de origem portuguesa, que tinha na
+                                cozinha uma forma de expressar seu amor pela família. O doce estava sempre presente nas
+                                celebrações familiares, servido tradicionalmente em um prato redondo de vidro. Anos
+                                depois, sua receita foi reencontrada em seu antigo caderno, escrita à mão, e reproduzida
+                                por sua filha e bisneta. Desde então, preparar o pudim é também uma maneira de preservar
+                                sua memória e manter viva uma tradição que atravessa gerações.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+        <section id="historias" class="recipes family-stories">
+            <div class="narrow">
+                <div class="overline">MEMÓRIAS &amp; AFETO</div>
+                <h2>Fotos de Família</h2>
+                <p class="subtitle">Cada família tem suas próprias histórias. São lembranças, encontros e tradições que
+                    permanecem à mesa e atravessam gerações.</p>
+                <div class="cards">
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-01.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-01.jpeg" alt="Foto da família 1"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>Um jantar entre Breno, sua avó Cenira e seu tio Gustavo. Uma ocasião simples, mas
+                                especial, marcada pelo carinho e pela alegria de estarem juntos. Momentos como esse
+                                mostram que compartilhar uma refeição também é uma forma de fortalecer os laços
+                                familiares e construir boas lembranças.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-02.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-02.jpeg" alt="Foto da família 2"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>Um momento especial na Arena MRV: a primeira vez que Kevyn levou o pai e a irmã para
+                                assistir a um jogo do Atlético. Uma experiência marcada pela paixão pelo Galo e pela
+                                emoção de compartilhar esse sentimento em família. Para a irmã, foi ainda mais especial:
+                                sua primeira vez em um estádio de futebol. Uma lembrança para guardar para sempre.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-03.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-03.jpeg" alt="Foto da família 3"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>Um encontro em família para celebrar o aniversário do meu irmão, cercado de carinho, boas
+                                conversas e muitas risadas ao redor da mesa. Foi uma ocasião de compartilhar histórias,
+                                criar novas memórias e aproveitar os pequenos prazeres de estar juntos, especialmente
+                                com o tradicional e delicioso bolo de cenoura da minha avó, que tornou o momento ainda
+                                mais especial.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-04.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-04.jpeg" alt="Foto da família 4"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>O amor pela cozinha surgiu na infância, ao observar a avó Graça preparar receitas para a
+                                família. Com o tempo, a paixão pelos doces cresceu, e a tradição de preparar as
+                                sobremesas dos encontros familiares passou da avó para a neta. Entre suas receitas, o
+                                brownie conquistou o paladar de todos. Mais do que uma sobremesa, ele representa o
+                                carinho e os ensinamentos transmitidos entre gerações.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-05.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-05.jpeg" alt="Foto da família 5"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>Registro de uma festa de 15 anos, ocasião que reuniu a família para celebrar e
+                                compartilhar momentos de alegria. Entre conversas, sorrisos e comemorações, a fotografia
+                                guarda a lembrança de uma noite especial e reforça a importância de estar presente nos
+                                momentos marcantes da vida em família.</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <!-- Substitua o arquivo familia-06.jpg pela foto real -->
+                        <div class="family-photo"><img src="imagensfamilia-06.jpeg" alt="Foto da família 6"
+                                loading="lazy"></div>
+                        <div class="card-body">
+                            <div class="tag">FOTO DE FAMÍLIA</div>
+
+                            <p>Não foi só a receita da Maria Iolanda que passou pra frente, seus costumes também! Essa é
+                                uma foto dela com uma de suas filhas (Solange) e uma de suas netas (Isadora) no Salão de
+                                Assembleias das Testemunhas de Jeová, um lugar que tanto amava.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="pdf-section">
+                    <div>
+                        <h3>Um livro de memórias</h3>
+                        <p>Conheça nosso livro digital de receitas e histórias de família.</p>
+                    </div><button id="pdfButton" type="button">Abrir livro digital ↗</button>
+                </div>
+            </div>
+        </section>
+        <section class="submit" id="envie">
+            <div class="submit-inner">
+                <div class="submit-copy">
+                    <div class="overline">FAÇA PARTE</div>
+                    <h2>Envie sua<br>receita.</h2>
+                    <p>Queremos que você também seja um co-criador dessa história. Compartilhe uma receita que tenha
+                        significado para você e conte o que existe por trás dela.</p>
+                    <p class="italic">Sua receita pode ser simples. O que importa é a história que ela carrega.</p>
+                </div>
+                <form id="recipeForm" class="form">
+                    <div class="two"><label>Nome<input name="nome" placeholder="Seu nome"
+                                required></label><label>E-mail<input type="email" name="email"
+                                placeholder="seuemail@email.com" required></label></div><label>Nome da receita<input
+                            name="receita" placeholder="Ex.: Bolo de chocolate da minha mãe"
+                            required></label><label>Ingredientes<textarea name="ingredientes" rows="5"
+                            placeholder="Liste os ingredientes..." required></textarea></label><label>Modo de
+                        preparo<textarea name="preparo" rows="6" placeholder="Conte como a receita é preparada..."
+                            required></textarea></label><label>História da receita<textarea name="historia" rows="7"
+                            placeholder="Por que essa receita é especial para sua família?"
+                            required></textarea></label><label>Foto da receita (opcional)<input type="file" id="foto"
+                            name="foto" accept="image/*"><small id="fileLabel">Selecione uma foto (JPG, PNG
+                            etc.).</small></label><button type="submit">Enviar minha história →</button>
+                    <p id="formMessage" class="message" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h3>O QUE FICA À MESA</h3>
+        <p>Um projeto sobre receitas, memórias, afeto e as histórias que passam de geração em<br> geração.</p>
+        <small>Projeto acadêmico em desenvolvimento · Breno Carvalho · Júnia Tavares · Laura Vitória · Isadora Santos ·
+            Kevyn Souza</small>
+    </footer>
+    <dialog id="pdfDialog">
+        <h3>Livro digital em breve</h3>
+        <p>Quando o PDF estiver pronto, basta adicionar o arquivo e configurar o endereço no script.js.</p><button
+            id="closeDialog">Fechar</button>
+    </dialog>
+</body>
+
+</html>
